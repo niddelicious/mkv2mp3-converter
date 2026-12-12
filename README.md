@@ -17,3 +17,9 @@ Unless altered, the script will output the 320Kbps MP3 file in the users Music d
 
 ## Purpose
 I got tired of manually converting the 2nd audio track from MKV files into MP3 files, by loading the MKV into Audacity, running my macros for eliminating intro- and outro-silence, updating the ID3 information and cover art manually with MP3tag, and then renaming the file to a URL-friendly format. So I made this script to automate the process.
+
+## License
+
+Copyright (C) 2024–2026 Nidde Nedelius
+
+Licensed under the [GNU Affero General Public License v3.0 or later](LICENSE) (`AGPL-3.0-or-later`). You may use, study, change and share it, as long as anything you distribute or run as a network service based on it is shared under the same license, with its source.
